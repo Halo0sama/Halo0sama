@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 252" width="540" height="252" role="img">
+<title>ExpressAssistant • 云雀 · 快递助手</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.m{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+
+.small {display:none}
+@media (max-width:269px) {
+  .name,.desc,.tag,.src{display:none}
+  .small{display:inline}
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="frame"><rect width="540" height="252" rx="20"/></clipPath>
+<g clip-path="url(#frame)">
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2=".25"><stop offset="0.0" stop-color="#281a21" stop-opacity="1"/><stop offset="0.45" stop-color="#281a21" stop-opacity="1"/><stop offset="1.0" stop-color="#5f2e26" stop-opacity="1"/></linearGradient>
+<linearGradient id="label" x1="0" y1="0" x2="1" y2=".8"><stop offset="0.0" stop-color="#ffbfbb" stop-opacity="1"/><stop offset="1.0" stop-color="#bf7bee" stop-opacity="1"/></linearGradient>
+<linearGradient id="orb" x1="0" y1="0" x2=".4" y2="1"><stop offset="0.0" stop-color="#5bf0c4" stop-opacity="1"/><stop offset="0.5" stop-color="#087f82" stop-opacity="1"/><stop offset="1.0" stop-color="#0a535c" stop-opacity="1"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#fff0c8" stop-opacity="1"/><stop offset="0.5" stop-color="#ffa07d" stop-opacity="1"/><stop offset="1.0" stop-color="#dd6581" stop-opacity="1"/></linearGradient>
+<radialGradient id="light" ><stop offset="0" stop-color="#ffac65" stop-opacity="0.58"/><stop offset="1" stop-color="#ffac65" stop-opacity="0"/></radialGradient>
+<radialGradient id="shadow" ><stop offset="0" stop-color="#281a21" stop-opacity="0.55"/><stop offset="1" stop-color="#281a21" stop-opacity="0"/></radialGradient>
+<path d="M0 0H540V252H0Z" fill="url(#bg)" />
+<g transform="translate(420 126)" class="art">
+<circle cx="0" cy="0" r="158" fill="url(#light)" /><ellipse cx="0" cy="84" rx="102" ry="14" fill="url(#shadow)" /><path d="M-139 20C-124-33-101-18-119-1S-92 35-82-35S-25-102 8-92" fill="none" stroke="#ffbb78" stroke-width="2" opacity="0.9" stroke-dasharray="6 6"/>
+<path d="M-91-39L-2-84L91-39V52L0 98L-91 52Z" fill="#ffce84" />
+<path d="M-91-39L0 5V98L-91 52Z" fill="#f7944e" />
+<path d="M0 5L91-39V52L0 98Z" fill="#cb5b31" />
+<path d="M-61-54L-39-65L53-21V9L44 8L32 20V-10Z" fill="#ffe6b0" />
+<path d="M32-10L53-21V9L44 8L32 20Z" fill="#eea861" />
+<path d="M-91-39L0 5L91-39M0 5V98" fill="none" stroke="#fff6cb" stroke-width="2" opacity="0.72" />
+<path d="M-45-16L44-61" fill="none" stroke="#a9542c" stroke-width="1.5" opacity="0.58" />
+<path d="M-45-16L44-61L49-58L-40-13Z" fill="#ffefae" opacity=".52"/>
+<g transform="matrix(.89 .43 0 .89 -79 -17)" >
+<path d="M4 50L25 29L17 11L41 25Q53 6 65 21L72 23L64 28Q60 52 29 52Z" fill="#fff5d5" />
+<circle cx="55" cy="21" r="2.4" fill="#bc6330" /></g>
+<g transform="matrix(1 -.49 0 1 38 52)" >
+<path d="M-8-15H41V11H-8Z" fill="#ffe6bc" />
+<path d="M0-10v15h2v-15Z" fill="#8a4931" />
+<path d="M4-10v15h4v-15Z" fill="#8a4931" />
+<path d="M10-10v15h1v-15Z" fill="#8a4931" />
+<path d="M14-10v15h2v-15Z" fill="#8a4931" />
+<path d="M20-10v15h4v-15Z" fill="#8a4931" />
+<path d="M27-10v15h1v-15Z" fill="#8a4931" />
+<path d="M30-10v15h3v-15Z" fill="#8a4931" />
+</g>
+<path d="M-108 69L-74 86M-130 68L-111 77" fill="none" stroke="#ffb15d" stroke-width="3" opacity="0.63" />
+</g>
+<g transform="translate(324 41) scale(8)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<g transform="translate(519 74) scale(6)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<g transform="translate(288 195) scale(6)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<g transform="translate(507 217) scale(8)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<text x="29" y="55" font-size="17" font-weight="600" letter-spacing="1.4" fill="#ffac65" class="m tag">ANDROID  /  KOTLIN</text>
+<text x="27" y="119" font-size="31" font-weight="700" letter-spacing="-0.9" fill="#fff" class="name">ExpressAssistant</text>
+<text x="29" y="160" font-size="23" font-weight="500" letter-spacing="0.1" fill="#fff1df" class="desc">云雀 · 快递助手</text>
+<g transform="translate(30 197)" class="src">
+<path d="M0 14L16-2M2-2H16V12" fill="none" stroke="#ffac65" stroke-width="3" opacity="1" />
+<text x="31" y="15" font-size="17" font-weight="600" letter-spacing="1.9" fill="#ffac65" class="m">SOURCE</text>
+</g>
+<g transform="translate(28 0)" class="small">
+<text x="0" y="111" font-size="51" font-weight="650" letter-spacing="0" fill="#fff" >快递助手</text>
+<text x="0" y="170" font-size="37" font-weight="500" letter-spacing="0" fill="#fff1df" >多平台查件</text>
+<path d="M0 220L24 196M0 196H24V220" fill="none" stroke="#ffac65" stroke-width="5" opacity="1" />
+</g>
+
+</g></svg>

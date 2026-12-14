@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 252" width="540" height="252" role="img">
+<title>PureListen • 净听 · 无损独占播放</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.m{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+
+.small {display:none}
+@media (max-width:269px) {
+  .name,.desc,.tag,.src{display:none}
+  .small{display:inline}
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="frame"><rect width="540" height="252" rx="20"/></clipPath>
+<g clip-path="url(#frame)">
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2=".25"><stop offset="0.0" stop-color="#f3ecff" stop-opacity="1"/><stop offset="0.45" stop-color="#f3ecff" stop-opacity="1"/><stop offset="1.0" stop-color="#d9c0ff" stop-opacity="1"/></linearGradient>
+<linearGradient id="label" x1="0" y1="0" x2="1" y2=".8"><stop offset="0.0" stop-color="#ffbfbb" stop-opacity="1"/><stop offset="1.0" stop-color="#bf7bee" stop-opacity="1"/></linearGradient>
+<linearGradient id="orb" x1="0" y1="0" x2=".4" y2="1"><stop offset="0.0" stop-color="#5bf0c4" stop-opacity="1"/><stop offset="0.5" stop-color="#087f82" stop-opacity="1"/><stop offset="1.0" stop-color="#0a535c" stop-opacity="1"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#fff0c8" stop-opacity="1"/><stop offset="0.5" stop-color="#ffa07d" stop-opacity="1"/><stop offset="1.0" stop-color="#dd6581" stop-opacity="1"/></linearGradient>
+<radialGradient id="light" ><stop offset="0" stop-color="#d5a7ff" stop-opacity="0.58"/><stop offset="1" stop-color="#d5a7ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="shadow" ><stop offset="0" stop-color="#19172e" stop-opacity="0.55"/><stop offset="1" stop-color="#19172e" stop-opacity="0"/></radialGradient>
+<path d="M0 0H540V252H0Z" fill="url(#bg)" />
+<g transform="translate(420 126)" class="art">
+<circle cx="0" cy="0" r="158" fill="url(#light)" /><circle cx="0" cy="0" r="110" fill="#160d32" stroke="#a892ef" stroke-width="1.6"/><g transform="rotate(24)" >
+<path d="M0 0L-49-96A108 108 0 0 1 39-101Z" fill="#8c69cd" opacity=".34"/>
+<path d="M0 0L-22-106A108 108 0 0 1 7-108Z" fill="#b08ede" opacity=".25"/>
+</g>
+<g transform="rotate(204)" >
+<path d="M0 0L-49-96A108 108 0 0 1 39-101Z" fill="#8c69cd" opacity=".34"/>
+<path d="M0 0L-22-106A108 108 0 0 1 7-108Z" fill="#b08ede" opacity=".25"/>
+</g>
+<circle cx="0" cy="0" r="44" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="48" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.16"/><circle cx="0" cy="0" r="52" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="56" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="60" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="64" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.16"/><circle cx="0" cy="0" r="68" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="72" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="76" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="80" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.16"/><circle cx="0" cy="0" r="84" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="88" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="92" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="96" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.16"/><circle cx="0" cy="0" r="100" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="104" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="108" fill="none" stroke="#c2a9ff" stroke-width="1.1" opacity="0.45"/><circle cx="0" cy="0" r="39" fill="url(#label)" /><circle cx="0" cy="0" r="32" fill="none" stroke="#ffe3dd" stroke-opacity=".8"/><circle cx="0" cy="0" r="6" fill="#21113d" /><path d="M-12-15Q-2-24 13-15Q3-11-12-15" fill="#fff2fb" />
+<circle cx="97" cy="-75" r="21" fill="#514966" stroke="#f1d6ff" stroke-width="3"/><circle cx="97" cy="-75" r="9" fill="#eedfff" /><path d="M97-75L88 11L57 45" fill="none" stroke="#281833" stroke-width="13" opacity="0.74" />
+<path d="M97-75L85 9L54 43" fill="none" stroke="#e5d6ff" stroke-width="8" opacity="1" />
+<g transform="translate(54 43) rotate(42)" >
+<path d="M-11-12H11V19H-11Z" fill="#fff2f8" />
+<path d="M-8 19H8L5 25H-5Z" fill="#fa88b2" />
+<path d="M-6 6H6" fill="none" stroke="#645580" stroke-width="3" opacity="1" />
+</g>
+</g>
+<g transform="translate(324 41) scale(8)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<g transform="translate(519 74) scale(6)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<g transform="translate(288 195) scale(6)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<g transform="translate(507 217) scale(8)" >
+<path d="M0-1Q.045-.06.76 0Q.045.06 0 1Q-.045.06-.76 0Q-.045-.06 0-1" fill="#fff" />
+</g>
+<text x="29" y="55" font-size="17" font-weight="600" letter-spacing="1.4" fill="#402e6c" class="m tag">macOS  /  SWIFT</text>
+<text x="27" y="119" font-size="36" font-weight="700" letter-spacing="-0.9" fill="#19172e" class="name">PureListen</text>
+<text x="29" y="160" font-size="23" font-weight="500" letter-spacing="0.1" fill="#402e6c" class="desc">净听 · 无损独占播放</text>
+<g transform="translate(30 197)" class="src">
+<path d="M0 14L16-2M2-2H16V12" fill="none" stroke="#402e6c" stroke-width="3" opacity="1" />
+<text x="31" y="15" font-size="17" font-weight="600" letter-spacing="1.9" fill="#402e6c" class="m">SOURCE</text>
+</g>
+<g transform="translate(28 0)" class="small">
+<text x="0" y="111" font-size="51" font-weight="650" letter-spacing="0" fill="#19172e" >净听</text>
+<text x="0" y="170" font-size="37" font-weight="500" letter-spacing="0" fill="#402e6c" >无损播放</text>
+<path d="M0 220L24 196M0 196H24V220" fill="none" stroke="#402e6c" stroke-width="5" opacity="1" />
+</g>
+
+</g></svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 195" width="1120" height="195" role="img">
+<title>Kotlin, Java, Swift, TypeScript, Python, C • Jetpack Compose, Shizuku, Core Audio, Astro, GitHub Actions</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.m{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+
+@media(max-width:560px){
+  .detail{display:none}
+  .mark{transform:translate(-54px,-30px) scale(1.7)}
+  .lang{font-size:36px;transform:translateY(63px);letter-spacing:-1px}
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="frame"><rect width="1120" height="195" rx="0"/></clipPath>
+<g clip-path="url(#frame)">
+<g transform="translate(95 39)" >
+<g transform="translate(-32 -32)" class="mark">
+<linearGradient id="k" x1="1" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#fe805e" stop-opacity="1"/><stop offset="0.5" stop-color="#cb40db" stop-opacity="1"/><stop offset="1.0" stop-color="#7164ff" stop-opacity="1"/></linearGradient>
+<path d="M4 5H61L33 32L61 59H4Z" fill="url(#k)" />
+</g>
+</g>
+<text x="95" y="108" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#1d3554" text-anchor="middle" class="lang">Kotlin</text>
+<g transform="translate(281 39)" >
+<g transform="translate(-32 -32)" class="mark">
+<path d="M10 32Q12 54 28 54H33Q48 54 49 32ZM49 35C63 30 59 46 46 45M8 60H52" fill="none" stroke="#2464a9" stroke-width="4" opacity="1" />
+<path d="M25 26C11 13 38 14 31 1M35 26C27 21 44 17 42 10" fill="none" stroke="#f77935" stroke-width="4" opacity="1" />
+</g>
+</g>
+<text x="281" y="108" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#1d3554" text-anchor="middle" class="lang">Java</text>
+<g transform="translate(467 39)" >
+<g transform="translate(-32 -32)" class="mark">
+<path d="M3 41Q18 56 35 44Q21 35 7 12L32 32L15 9L43 30Q48 22 38 3Q58 16 54 40Q62 47 60 59Q53 49 45 53Q20 67 3 41Z" fill="#f77935" />
+</g>
+</g>
+<text x="467" y="108" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#1d3554" text-anchor="middle" class="lang">Swift</text>
+<g transform="translate(653 39)" >
+<g transform="translate(-32 -32)" class="mark">
+<path d="M4 4H60V60H4Z" fill="#3178c6" />
+<path d="M12 31H31M22 31V54M52 34C49 27 34 29 37 37C38 41 52 41 51 49C50 56 36 54 35 50" fill="none" stroke="#fff" stroke-width="4.8" opacity="1" />
+</g>
+</g>
+<text x="653" y="108" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#1d3554" text-anchor="middle" class="lang">TypeScript</text>
+<g transform="translate(839 39)" >
+<g transform="translate(-32 -32)" class="mark">
+<g transform="" color="#387cba">
+<path d="M31 4Q18 4 18 10V18H33V21H11Q2 21 2 33Q2 45 11 45H15V40Q15 30 26 30H39Q46 30 46 22V11Q46 4 31 4Z" fill="currentColor" />
+<circle cx="24" cy="11" r="2.7" fill="white" /></g>
+<g transform="rotate(180 32 32)" color="#f7c343">
+<path d="M31 4Q18 4 18 10V18H33V21H11Q2 21 2 33Q2 45 11 45H15V40Q15 30 26 30H39Q46 30 46 22V11Q46 4 31 4Z" fill="currentColor" />
+<circle cx="24" cy="11" r="2.7" fill="white" /></g>
+</g>
+</g>
+<text x="839" y="108" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#1d3554" text-anchor="middle" class="lang">Python</text>
+<g transform="translate(1025 39)" >
+<g transform="translate(-32 -32)" class="mark">
+<path d="M32 1L60 17V48L32 63L4 48V17Z" fill="#5183bd" />
+<path d="M4 48L60 17V48L32 63Z" fill="#26558f" />
+<path d="M46 24A16 16 0 1 0 46 40" fill="none" stroke="#fff" stroke-width="8" opacity="1" />
+</g>
+</g>
+<text x="1025" y="108" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#1d3554" text-anchor="middle" class="lang">C</text>
+<path d="M25 135H1095" fill="none" stroke="#385777" stroke-width="1.4" opacity="0.35" class="detail"/>
+<text x="136" y="181" font-size="25" font-weight="500" letter-spacing="0" fill="#385777" text-anchor="middle" class="detail">Jetpack Compose</text>
+<text x="391" y="181" font-size="25" font-weight="500" letter-spacing="0" fill="#385777" text-anchor="middle" class="detail">Shizuku</text>
+<text x="568" y="181" font-size="25" font-weight="500" letter-spacing="0" fill="#385777" text-anchor="middle" class="detail">Core Audio</text>
+<text x="748" y="181" font-size="25" font-weight="500" letter-spacing="0" fill="#385777" text-anchor="middle" class="detail">Astro</text>
+<text x="976" y="181" font-size="25" font-weight="500" letter-spacing="0" fill="#385777" text-anchor="middle" class="detail">GitHub Actions</text>
+
+</g></svg>

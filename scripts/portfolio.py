@@ -67,7 +67,7 @@ def portfolio(day, animate=True):
     ink = "#122f5d" if day else "#f2faff"
     sub = "#275d8a" if day else "#98cdfb"
     s += label(
-        40, 60, "Explore the portfolio", 39, ink, 700, -0.8, 'class="invitation"'
+        40, 60, "探索作品集", 39, ink, 700, 2, 'class="invitation"'
     )
     s += label(42, 111, "30 件作品  /  4 个方向", 28, sub, 500, 0.4, 'class="caption"')
     s += '<g class="pixels">'
@@ -92,7 +92,7 @@ def portfolio(day, animate=True):
         "M1034 82L1060 56M1034 56H1060V82", "#daefff" if day else "#152852", 4
     )
     return svg(
-        "Explore the portfolio • 30 件作品，4 个方向",
+        "探索作品集 • 30 件作品，4 个方向",
         1120,
         138,
         s,

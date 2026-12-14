@@ -180,7 +180,7 @@ works = [
     (
         "pebbles",
         "Five Pebbles",
-        "8,001 格高的巨构",
+        "8,000 格高的巨构",
         "MINECRAFT  /  C",
         "#ff9b99",
         "#211a30",
@@ -235,7 +235,7 @@ def card(item, day):
         "express": ("快递助手", "多平台查件"),
         "voice": ("云雀助理", "对话与记忆"),
         "listen": ("净听", "无损播放"),
-        "pebbles": ("五块卵石", "8,001 格高"),
+        "pebbles": ("五块卵石", "8,000 格高"),
     }
     main, sub = compact[key]
     s += group(

@@ -2,7 +2,7 @@
 
 **挑剔，是创造的起点。**  I build things that I wish already existed.
 
-我给 Android 和 macOS 写工具，让各个平台的快递出现在同一个收件箱，让播放器跟着音源切换采样率。偶尔也用代码在 Minecraft 里造一座 8,001 格高的城市。
+我给 Android 和 macOS 写工具，让各个平台的快递出现在同一个收件箱，让播放器跟着音源切换采样率。偶尔也用代码在 Minecraft 里造一座 8,000 格高的城市。
 
 ### Selected works · 精选作品
 
@@ -12,7 +12,7 @@
 </p>
 <p align="center">
 <a href="https://github.com/Halo0sama/PureListen"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-listen-dark.svg"><img width="49%" src="./assets/card-listen-light.svg" alt="PureListen · 随音源切换采样率的 macOS 无损播放器"></picture></a>
-<a href="https://github.com/Halo0sama/RainWorld-FivePebbles-MC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pebbles-dark.svg"><img width="49%" src="./assets/card-pebbles-light.svg" alt="Five Pebbles · 用代码生成的 8,001 格高的 Minecraft 巨构"></picture></a>
+<a href="https://github.com/Halo0sama/RainWorld-FivePebbles-MC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pebbles-dark.svg"><img width="49%" src="./assets/card-pebbles-light.svg" alt="Five Pebbles · 用代码生成的 8,000 格高的 Minecraft 巨构"></picture></a>
 </p>
 
 <a href="https://halo0sama.github.io/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/portfolio-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img width="100%" src="./assets/portfolio-light.svg" alt="打开个人作品集 · 30 件作品，4 个方向，在线交互体验"></picture></a>

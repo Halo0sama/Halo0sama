@@ -1,4 +1,4 @@
-<a href="https://halo0sama.github.io/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flight-dark.svg"><img width="100%" src="./assets/flight-light.svg" alt="Halo0sama · Engineering never lies."></picture></a>
+<a href="https://halo0sama.github.io/about/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/flight-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/flight-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/flight-dark.svg"><img width="100%" src="./assets/flight-light.svg" alt="Halo0sama · Engineering never lies."></picture></a>
 
 **挑剔，是创造的起点。**  I build things that I wish already existed.
 
@@ -15,7 +15,7 @@
 <a href="https://github.com/Halo0sama/RainWorld-FivePebbles-MC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pebbles-dark.svg"><img width="49%" src="./assets/card-pebbles-light.svg" alt="Five Pebbles · 用代码生成的 8,001 格高的 Minecraft 巨构"></picture></a>
 </p>
 
-<a href="https://halo0sama.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img width="100%" src="./assets/portfolio-light.svg" alt="打开个人作品集 · 30 件作品，4 个方向，在线交互体验"></picture></a>
+<a href="https://halo0sama.github.io/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/portfolio-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img width="100%" src="./assets/portfolio-light.svg" alt="打开个人作品集 · 30 件作品，4 个方向，在线交互体验"></picture></a>
 
 <p align="center">
   <a href="https://halo0sama.github.io/#skylark">云雀系列</a> · <a href="https://halo0sama.github.io/#tools">工具</a> · <a href="https://halo0sama.github.io/#games">游戏</a> · <a href="https://halo0sama.github.io/#lab">创意实验</a>

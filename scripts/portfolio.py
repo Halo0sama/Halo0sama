@@ -55,7 +55,7 @@ def pixel_bird():
     )
 
 
-def portfolio(day):
+def portfolio(day, animate=True):
     s = grad(
         "dusk",
         ["#caebff", "#dcf5ff", "#bfcaff"] if day else ["#0e1e43", "#123155", "#352962"],
@@ -91,9 +91,19 @@ def portfolio(day):
     s += circle(1047, 69, 35, ink) + line(
         "M1034 82L1060 56M1034 56H1060V82", "#daefff" if day else "#152852", 4
     )
-    return svg("Explore the portfolio • 30 件作品，4 个方向", 1120, 138, s, 20, css)
+    return svg(
+        "Explore the portfolio • 30 件作品，4 个方向",
+        1120,
+        138,
+        s,
+        20,
+        css if animate else css.split("@keyframes", 1)[0],
+    )
 
 
 if __name__ == "__main__":
     for theme in ["light", "dark"]:
         (out / f"portfolio-{theme}.svg").write_text(portfolio(theme == "light"))
+        (out / f"portfolio-still-{theme}.svg").write_text(
+            portfolio(theme == "light", animate=False)
+        )

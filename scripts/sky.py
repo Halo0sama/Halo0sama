@@ -101,7 +101,7 @@ def ridge(knots, seed, rough, color):
     return path(d + "V350Z", color)
 
 
-def banner(day):
+def banner(day, animate=True):
     sky = (
         ["#62a9eb", "#aadfff", "#ffebca", "#edb1af"]
         if day
@@ -297,9 +297,19 @@ def banner(day):
     s += label(
         56, 226, "Engineering never lies.", 30, secondary, 450, 0.32, 'class="slogan"'
     )
-    return svg("Halo0sama • Engineering never lies.", 1120, 345, s, 24, motion)
+    return svg(
+        "Halo0sama • Engineering never lies.",
+        1120,
+        345,
+        s,
+        24,
+        motion if animate else motion.split("@keyframes", 1)[0],
+    )
 
 
 if __name__ == "__main__":
     for theme in ["light", "dark"]:
         (out / f"flight-{theme}.svg").write_text(banner(theme == "light"))
+        (out / f"flight-still-{theme}.svg").write_text(
+            banner(theme == "light", animate=False)
+        )
